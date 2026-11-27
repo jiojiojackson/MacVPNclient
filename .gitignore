@@ -1,0 +1,58 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Compiled app bundle & build outputs
+build/
+dist/
+*.app/
+*.dmg
+*.pkg
+*.zip
+
+# Third-party upstream source & build artifacts
+# (Our macOS utun & OpenSSL 4 changes are tracked in patches/softether-macos-utun.patch
+#  and automatically applied by ./scripts/build-app.sh on fresh clones)
+vendor/
+
+# Swift / Xcode / Clang build & module caches
+.build/
+.swiftpm/
+DerivedData/
+ModuleCache/
+xcuserdata/
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.moved-aside
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Runtime / temporary / credential / config files
+*.pid
+*.sock
+*.log
+vpn_client.config
+backup.vpn_client.config/
+client_log/
+network_backup.json
+servers_cache.json
+custom_servers.json
+
+# Editor / IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
